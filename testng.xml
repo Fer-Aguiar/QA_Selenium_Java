@@ -1,0 +1,8 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Curso Selenium Java">
+    <test name="Primeiros Testes">
+        <classes>
+            <class name="tests.PrimeiroTeste"/>
+        </classes>
+    </test>
+</suite>
